@@ -149,7 +149,7 @@ msgstr ""
 
 #. Name of the plugin
 #: classes/settings/admin/mrkv-buy-one-click-menu.php:34
-msgid "morkva quick order button"
+msgid "morkva Quick Order Button"
 msgstr ""
 
 #: templates/settings/template-buy-one-click-sections.php:34

@@ -1,11 +1,10 @@
 <?php 
 /**
- * Plugin Name: morkva quick order button
+ * Plugin Name: morkva Quick Order Button
  * Description: Add a quick order button to WooCommerce product pages. Customers send a short form, your manager gets the order — no cart needed.
- * Version: 0.3.0
+ * Version: 0.3.1
  * Requires at least: 5.2
  * Requires PHP: 7.4
- * Tested up to: 7.1
  * Author: bandido
  * Author URI: https://morkva.co.ua
  * Text Domain: morkva-buy-one-click
