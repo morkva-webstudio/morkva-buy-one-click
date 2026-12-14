@@ -4,7 +4,7 @@ Tags: woocommerce, quick order, buy now, request a quote, order button
 Requires at least: 5.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.4.0
+Stable tag: 0.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -118,6 +118,9 @@ Yes. [Quick Order Button Pro](https://morkva.co.ua/en/product/quick-order-button
 4. Plugin settings page
 
 == Changelog ==
+
+= 0.3.1 =
+* [dev] перевірили сумісність з WordPress 7.2
 
 = 0.3.0 =
 * [new] Request a Quote mode — for simple products without a price the button turns into "Get a quote"; the order is tagged as a quote request with an order note.
